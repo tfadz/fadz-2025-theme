@@ -1,0 +1,52 @@
+@media (max-width: 768px) {
+    .hero-top {
+        >.wp-block-media-text__media {
+            position: relative;
+
+            &:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: rgba(0, 0, 0, 0.25);
+            }
+        }
+
+        .wp-block-media-text__content {
+            position: absolute;
+            padding-top: 3rem !important;
+            padding-left: 1rem !important;
+            padding-right: 1rem !important;
+            top: 0;
+            z-index: 10;
+
+            * {
+                color: white !important;
+            }
+        }
+    }
+
+    .hero-about {
+        padding-top: 2rem;
+
+        .wp-block-media-text__content {
+            padding-left: 1rem !important;
+            padding-right: 1rem !important;
+        }
+
+        .wp-block-media-text__media {
+            display: none !important;
+        }
+    }
+}
+
+.home {
+    @media (max-width: 420px) {
+        .terry-title {
+            background: $blue;
+            color: $white;
+        }
+    }
+}

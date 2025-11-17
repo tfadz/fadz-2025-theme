@@ -1,0 +1,95 @@
+.wp-block-columns {
+  max-width: 1240px;
+  margin: 0 auto;
+
+  &.narrow {
+    max-width: 900px;
+  }
+
+  .wp-block-columns {
+
+    .wp-block-column {
+      @media (max-width: $small) {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+    }
+  }
+}
+
+// Social Links
+
+.site-main  {
+   .wp-block-social-links {
+    li {
+      font-size: inherit;
+    }
+  }
+}
+
+// Experience Section
+
+.experience {
+  h3 {
+    line-height: 1.2;
+
+    mark {
+      font-size: 1.125rem;
+      font-family: $primary-font;
+      font-weight: $bold;
+    }
+  }
+}
+
+.timeline {
+  position: relative;
+  min-height: 10rem;
+
+  @media (max-width: $small) {
+    min-height: 3rem;
+
+    >p {
+      margin: 0;
+      padding: 0;
+    }
+  }
+
+  p {
+    margin-top: 0;
+  }
+
+  &:before {
+    @media (min-width: 769px) {
+      content: "";
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      margin-left: 4px;
+      border-left-width: 1px;
+      border-left-style: solid;
+      border-color: rgba(gray, 0.25);
+      height: 100%;
+    }
+  }
+
+  &:after {
+    @media (min-width: 769px) {
+      content: "";
+      width: 15px;
+      height: 15px;
+      background: white;
+      border-radius: 100%;
+      border: 1px solid $blue;
+      display: inline-block;
+      margin-left: 10px;
+      position: absolute;
+      top: 0.28rem;
+      right: 1rem;
+    }
+  }
+
+  p {
+    display: flex;
+    align-items: center;
+  }
+}

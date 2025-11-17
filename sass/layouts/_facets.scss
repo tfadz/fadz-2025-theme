@@ -1,0 +1,86 @@
+.facetwp-facet-portfolio {
+  display: flex;
+
+  .facetwp-checkbox {
+    background: none;
+    border-radius: 33px;
+    border: 2px solid $blue;
+    height: 2.5rem;
+    line-height: 2rem;
+    font-size: 1.125rem;
+		font-family: "Oswald", serif;
+		font-weight: 700;
+    margin: 0 .5rem .75rem 0;
+    padding: 0 .8rem;
+		&.checked {
+			background: $blue;
+			color: $white;
+		}
+		&:hover {
+			background: $blue;
+			color: $white;
+		}
+		
+		.facetwp-counter {
+			display: none;
+		}
+  }
+}
+
+.facetwp-template {
+  .fwpl-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .fwpl-col, .post-image {
+    position: relative;
+  }
+
+  .post-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    background-color: rgba($blue, 0.9);
+    position: absolute;
+    top: auto;
+    font-size: 1.8rem;
+    font-weight: 700;
+    font-family: $secondary-font;
+    color: $white;
+    text-align: center;
+    opacity: 0;
+    transition: .3s ease-out;
+		z-index: 1;
+        @media (max-width: $xsmall) {
+          font-size: 1.25rem;
+          padding-left: 5px;
+          padding-right: 5px;
+        }
+
+    
+  }
+
+  .post-image a {
+    display: block;
+		overflow: hidden;
+		
+		img {
+			transition: .3s ease-out;
+	    transform: scale(1);
+			position: relative;
+		}	
+
+    &:hover {
+			.post-title {
+	      opacity: 1;
+	    }
+			img {
+		    transform: scale(1.1);
+			}
+		}
+  }
+}

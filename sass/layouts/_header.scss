@@ -1,0 +1,25 @@
+.site-header {
+    .site-branding {
+        display: none;
+    }
+}
+
+body:not(.home) {
+    .site-header {
+        position: relative;
+        max-width: 100%;
+
+        .site-branding {
+            display: block;
+            position: absolute;
+            top: 1rem;
+            z-index: 1000;
+            left: 1rem;
+
+            img {
+                width: 55px;
+                height: auto;
+            }
+        }
+    }
+}

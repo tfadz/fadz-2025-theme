@@ -1,0 +1,74 @@
+.gform_wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    background: none;
+    border: none;
+    border-radius: 0;
+    border-bottom: 2px solid $coral;
+    font-size: 1.25rem!important;
+    padding: 1rem 0 .95rem 0!important;
+    width: 100%;
+    appearance: none;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    color: $white;
+		
+		&::placeholder {
+			color: rgba($coral, .75);
+			font-size: 1.25rem!important;
+      font-weight: 300;
+		}
+
+    &:focus {
+      outline: none;
+      border-bottom: 1px dotted #EEE;
+    }
+  }
+
+  .gform_required_legend {
+    display: none;
+  }
+	
+	.gform_confirmation_message {
+		background: $white;
+		padding: 1rem;
+	}
+
+  label {
+    color: $white;
+    font-weight: $bold!important;
+		font-size: 1.25rem!important;
+		
+		.gfield_required {
+			font-weight: $bold;
+			font-family: $secondary-font;
+			color: yellow!important;
+		}
+  }
+
+  textarea {
+    height: 200px;
+  }
+
+  input[type=submit] {
+    border: none;
+    padding: 1rem;
+    min-width: 190px;
+    background: $coral;
+    font-family: $secondary-font;
+    font-weight: $regular;
+    font-size: 1.25rem;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+
+    &:hover {
+      background: $white;
+      color: $blue;
+      cursor: pointer;
+    }
+  }
+}

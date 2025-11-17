@@ -1,0 +1,48 @@
+// Utility Classes
+.text-center {
+  text-align: center;
+}
+
+.align-center {
+  display: flex;
+  align-items: center;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+}
+
+.flex-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.no-underline a {
+  text-decoration: none;
+}
+
+// Spacing Utilities
+$spacing-values: (
+  0: 0,
+  0-5: 0.5rem,
+  1: 1rem,
+  2: 2rem,
+  3: 3rem,
+  4: 4rem
+);
+
+@each $key, $value in $spacing-values {
+  .m-#{$key} { margin: $value !important; }
+  .p-#{$key} { padding: $value !important; }
+
+  .mt-#{$key} { margin-top: $value !important; }
+  .mb-#{$key} { margin-bottom: $value !important; }
+  .ml-#{$key} { margin-left: $value !important; }
+  .mr-#{$key} { margin-right: $value !important; }
+
+  .pt-#{$key} { padding-top: $value !important; }
+  .pb-#{$key} { padding-bottom: $value !important; }
+  .pl-#{$key} { padding-left: $value !important; }
+  .pr-#{$key} { padding-right: $value !important; }
+}
