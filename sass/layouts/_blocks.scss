@@ -1,5 +1,5 @@
 // variables
-$two-col-min-height: 600px;
+$two-col-min-height: 650px;
 $two-col-padding: 5% 8%;
 
 .two-col-media {
@@ -10,7 +10,7 @@ $two-col-padding: 5% 8%;
     flex-wrap: wrap;
 
     &:first-child {
-        margin-top: -.8rem;
+        margin-top: -0.8rem;
     }
 
     @media (max-width: 1023px) {
@@ -24,6 +24,13 @@ $two-col-padding: 5% 8%;
         @media (max-width: 1023px) {
             flex-direction: column;
         }
+
+        @media (min-width: 1100px) {
+            .two-col-media__content {
+                max-width: 700px;
+                margin: 0 auto;
+            }
+        }
     }
 
     &__img-wrapper {
@@ -33,7 +40,7 @@ $two-col-padding: 5% 8%;
         position: relative;
         overflow: hidden;
         width: 100%;
-        display: flex
+        display: flex;
     }
 
     &__img {
@@ -62,7 +69,6 @@ $two-col-padding: 5% 8%;
         @media (max-width: 1023px) {
             $two-col-padding: 3% 5%;
         }
-
 
         h1 {
             margin-bottom: 0;
@@ -93,11 +99,29 @@ $two-col-padding: 5% 8%;
                 color: #111;
             }
         }
+
+        .social-media-list {
+            display: flex;
+
+            li {
+                &:not(:last-child) {
+                    margin-right: 1rem;
+                }
+
+                .fab {
+                    font-size: 2rem;
+                }
+                a:hover {
+                    .fab {
+                        color: $blue;
+                    }
+                }
+            }
+        }
     }
 
     @media (max-width: 1023px) {
         &:has(h1) {
-
             .two-col-media__img-wrapper {
                 &:before {
                     content: "";

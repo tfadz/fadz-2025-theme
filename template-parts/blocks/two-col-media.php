@@ -23,7 +23,16 @@
               <?php endif; ?>
 
               <?php if (get_field('tcm_subtitle')): ?><h3><?php echo get_field('tcm_subtitle'); ?></h3><?php endif; ?>
-              <div><?php echo get_field('tcm_content'); ?></div>
+              <div>
+                  <p><?php echo get_field('tcm_content'); ?></p>
+              </div>
+
+              <ul class="social-media-list">
+                   <?php if (have_rows('social_media')) : while (have_rows('social_media')) : the_row(); ?>
+                  <?php $link = get_sub_field('url'); ?>
+                  <li><a href="<?php echo esc_url($link) ?>" target="_blank"><?php echo get_sub_field('icon') ?></a></li>
+                  <?php endwhile; endif; ?>
+              </ul>
           </div>
       </div>
   </section>
